@@ -143,10 +143,10 @@ export default function Information() {
         id="resume"
       >
         <h2>{t.resume.title}</h2>
-        <a className={Styles.downloadButton} href="/cv/Curriculum_en.pdf" download>
+        <a className={Styles.downloadButton} href="/cv/Julian_Lara_CV_FullStack_EN.pdf" download>
           {t.resume.downloadEn}
         </a>
-        <a className={Styles.downloadButton} href="/cv/Curriculum_es.pdf" download>
+        <a className={Styles.downloadButton} href="/cv/Julian_Lara_CV_FullStack_ES.pdf" download>
           {t.resume.downloadEs}
         </a>
       </section>
