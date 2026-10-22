@@ -4,6 +4,13 @@ import { useLanguage } from '../../i18n/LanguageContext.tsx'
 
 const projects = [
   {
+    name: 'Russian Virtual Course',
+    stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Prisma'],
+    image: '/imgProjects/russianCourse.png',
+    repo: 'https://github.com/ElJulii/russian-course',
+    demo: 'https://russian-course-rho.vercel.app/',
+  },
+  {
     name: 'BioAlert',
     stack: ['Next.js', 'NestJS', 'PostgreSQL', 'Prisma', 'YOLOv8 AI'],
     image: '/imgProjects/BioAlertWeb.png',
@@ -23,13 +30,6 @@ const projects = [
     image: '/imgProjects/latinDay.png',
     repo: 'https://github.com/DataJoshua/latinoamerica-ru',
     demo: 'https://latinos-kfu.netlify.app/',
-  },
-  {
-    name: 'Apartments Marketplace',
-    stack: ['React'],
-    image: '/imgProjects/apartmentsWeb.png',
-    repo: 'https://github.com/ElJulii/Apartments_Laras',
-    demo: 'https://eljulii.github.io/Apartments_Laras/build/',
   },
   {
     name: '500/700 Company Website',
