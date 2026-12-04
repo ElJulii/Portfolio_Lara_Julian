@@ -22,7 +22,7 @@ const projects = [
     stack: ['Next.js'],
     image: '/imgProjects/ww2Web.png',
     repo: 'https://github.com/ElJulii/WW2_legacy',
-    demo: 'https://ww-2-legacy.vercel.app/',
+    demo: 'https://ww2.julianlara.dev/',
   },
   {
     name: 'Latin Day',
